@@ -1,4 +1,5 @@
 # syed-abdullah-shaleem-portfolio
+I am an IT Infrastructure Support Specialist focused on network security operations, enterprise end-user support, certificate lifecycle management and business-critical application support.
 # Hi, I'm Syed Abdullah Shaleem 👋
 **Infrastructure Support Specialist | Network Security Operations | Banking IT | End-User Computing**
 
